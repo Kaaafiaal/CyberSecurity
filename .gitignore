@@ -221,3 +221,25 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# OS and editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Secrets and private data
+.env
+*.key
+*.pem
+credentials*
+passwords*
+secrets*
+
+# Packet captures and raw lab data
+*.pcap
+*.pcapng
+
+# Temporary files
+*.tmp
+*.swp
